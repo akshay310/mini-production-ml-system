@@ -1,0 +1,46 @@
+{
+    "health_check": {
+        "status": "healthy",
+        "model_loaded": true,
+        "model_name": "Logistic Regression",
+        "model_version": "20261203T153048Z"
+    },
+    "request": {
+        "customerID": "TEST-001",
+        "gender": "Female",
+        "SeniorCitizen": 0,
+        "Partner": "No",
+        "Dependents": "No",
+        "tenure": 5,
+        "PhoneService": "Yes",
+        "MultipleLines": "No",
+        "InternetService": "Fiber optic",
+        "OnlineSecurity": "No",
+        "OnlineBackup": "No",
+        "DeviceProtection": "No",
+        "TechSupport": "No",
+        "StreamingTV": "Yes",
+        "StreamingMovies": "Yes",
+        "Contract": "Month-to-month",
+        "PaperlessBilling": "Yes",
+        "PaymentMethod": "Electronic check",
+        "MonthlyCharges": 95.5,
+        "TotalCharges": 477.5
+    },
+    "prediction_response": {
+        "customerID": "TEST-001",
+        "churn_probability": 0.8930565252262744,
+        "predicted_class": 1,
+        "prediction": "Churn",
+        "threshold": 0.4878800961136631,
+        "model_name": "Logistic Regression",
+        "model_version": "20261203T153048Z",
+        "inference_latency_ms": 4.7949,
+        "unknown_categories": [],
+        "missing_features": []
+    },
+    "http_status": 200,
+    "client_latency_ms": 26.88250015489757,
+    "server_latency_ms": 6.1283,
+    "request_id": "59e3c937-3671-4e4e-98f9-c830fc98608f"
+}

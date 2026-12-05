@@ -1,0 +1,47 @@
+{
+    "model_name": "Logistic Regression",
+    "model_version": "20261203T153048Z",
+    "benchmark_environment": {
+        "platform": "Windows-10-10.0.26200-SP0",
+        "python_version": "3.11.9",
+        "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+        "concurrency": 1,
+        "connection_reuse": true,
+        "warmup_requests": 20
+    },
+    "total_requests": 1000,
+    "successful_requests": 1000,
+    "failed_requests": 0,
+    "success_rate_percent": 100.0,
+    "error_rate_percent": 0.0,
+    "total_duration_seconds": 5.7796333997976035,
+    "throughput_requests_per_second": 173.02135461308305,
+    "successful_requests_per_second": 173.02135461308305,
+    "client_latency": {
+        "mean_ms": 5.7572467010468245,
+        "minimum_ms": 4.1190998163074255,
+        "p50_ms": 5.06055005826056,
+        "p95_ms": 9.014739957638085,
+        "p99_ms": 13.813464043196289,
+        "maximum_ms": 45.80250009894371,
+        "std_ms": 2.3232419080686944
+    },
+    "server_latency": {
+        "mean_ms": 3.9335871,
+        "minimum_ms": 2.8854,
+        "p50_ms": 3.4525,
+        "p95_ms": 6.182419999999999,
+        "p99_ms": 10.292029,
+        "maximum_ms": 43.5139,
+        "std_ms": 1.8498748953493016
+    },
+    "inference_latency": {
+        "mean_ms": 2.8087286,
+        "minimum_ms": 2.1277,
+        "p50_ms": 2.5004,
+        "p95_ms": 4.255335,
+        "p99_ms": 7.919977,
+        "maximum_ms": 41.5324,
+        "std_ms": 1.512421097790572
+    }
+}

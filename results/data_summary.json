@@ -1,0 +1,52 @@
+{
+    "total_records": 7043,
+    "total_columns": 21,
+    "feature_count": 19,
+    "missing_values": {
+        "customerID": 0,
+        "gender": 0,
+        "SeniorCitizen": 0,
+        "Partner": 0,
+        "Dependents": 0,
+        "tenure": 0,
+        "PhoneService": 0,
+        "MultipleLines": 0,
+        "InternetService": 0,
+        "OnlineSecurity": 0,
+        "OnlineBackup": 0,
+        "DeviceProtection": 0,
+        "TechSupport": 0,
+        "StreamingTV": 0,
+        "StreamingMovies": 0,
+        "Contract": 0,
+        "PaperlessBilling": 0,
+        "PaymentMethod": 0,
+        "MonthlyCharges": 0,
+        "TotalCharges": 11,
+        "Churn": 0
+    },
+    "class_distribution": {
+        "0": 5174,
+        "1": 1869
+    },
+    "partitions": {
+        "train": {
+            "records": 4930,
+            "churned": 1308,
+            "retained": 3622,
+            "churn_rate": 0.2653144016227181
+        },
+        "validation": {
+            "records": 1056,
+            "churned": 280,
+            "retained": 776,
+            "churn_rate": 0.26515151515151514
+        },
+        "test": {
+            "records": 1057,
+            "churned": 281,
+            "retained": 776,
+            "churn_rate": 0.26584673604541154
+        }
+    }
+}

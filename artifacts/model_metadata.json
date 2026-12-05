@@ -1,0 +1,53 @@
+{
+    "model_name": "Logistic Regression",
+    "model_version": "20261203T153048Z",
+    "training_timestamp": "2026-12-03T15:30:48.888384+00:00",
+    "threshold": 0.4878800961136631,
+    "threshold_selection": {
+        "threshold": 0.4878800961136631,
+        "validation_precision": 0.5,
+        "validation_recall": 0.825,
+        "validation_f1": 0.6226415094339622,
+        "minimum_precision_target": 0.5,
+        "precision_target_met": true,
+        "strategy": "maximum_recall_at_minimum_precision"
+    },
+    "training_records": 4930,
+    "validation_records": 1056,
+    "feature_count": 19,
+    "feature_columns": [
+        "tenure",
+        "MonthlyCharges",
+        "TotalCharges",
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod"
+    ],
+    "training_churn_rate": 0.2653144016227181,
+    "random_state": 42,
+    "python_version": "3.11.9",
+    "sklearn_version": "1.5.2",
+    "dataset_sha256": "88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a",
+    "model_sha256": "7870bf1197c4a04789e28c016b09178b16b8f2bcd22be2c6644c8a8aa2b46abf",
+    "training_details": {
+        "training_time_seconds": 2.495844400022179,
+        "best_parameters": {
+            "classifier__C": 1.0,
+            "classifier__penalty": "l1"
+        },
+        "best_cv_average_precision": 0.658989172931566
+    }
+}

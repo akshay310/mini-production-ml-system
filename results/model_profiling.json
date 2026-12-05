@@ -1,0 +1,28 @@
+[
+    {
+        "model": "Logistic Regression",
+        "records": 1000,
+        "artifact_size_kb": 2.8408203125,
+        "mean_latency_ms": 2.006161601515487,
+        "p50_latency_ms": 1.8396999221295118,
+        "p95_latency_ms": 2.8177000349387527,
+        "p99_latency_ms": 4.06861089868471,
+        "sequential_duration_seconds": 2.091154499910772,
+        "sequential_records_per_second": 478.20474290286506,
+        "batch_duration_seconds": 0.0039750998839735985,
+        "batch_records_per_second": 251566.00568244784
+    },
+    {
+        "model": "Random Forest",
+        "records": 1000,
+        "artifact_size_kb": 1265.4375,
+        "mean_latency_ms": 3.510922595160082,
+        "p50_latency_ms": 3.4030999522656202,
+        "p95_latency_ms": 4.633754899259657,
+        "p99_latency_ms": 5.569082798901945,
+        "sequential_duration_seconds": 3.611639800015837,
+        "sequential_records_per_second": 276.8825396141706,
+        "batch_duration_seconds": 0.010334599995985627,
+        "batch_records_per_second": 96762.33239684555
+    }
+]

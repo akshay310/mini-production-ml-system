@@ -1,0 +1,160 @@
+{
+    "training_details": {
+        "Dummy Classifier": {
+            "training_time_seconds": 0.022272299975156784,
+            "best_parameters": {},
+            "best_cv_average_precision": null
+        },
+        "Logistic Regression": {
+            "training_time_seconds": 2.495844400022179,
+            "best_parameters": {
+                "classifier__C": 1.0,
+                "classifier__penalty": "l1"
+            },
+            "best_cv_average_precision": 0.658989172931566
+        },
+        "Random Forest": {
+            "training_time_seconds": 31.003251099959016,
+            "best_parameters": {
+                "classifier__max_depth": 10,
+                "classifier__min_samples_leaf": 5,
+                "classifier__n_estimators": 100
+            },
+            "best_cv_average_precision": 0.6648829637528382
+        }
+    },
+    "validation_results": {
+        "Dummy Classifier": {
+            "threshold": 0.5,
+            "accuracy": 0.7348484848484849,
+            "balanced_accuracy": 0.5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0,
+            "macro_f1": 0.42358078602620086,
+            "average_precision": 0.26515151515151514,
+            "roc_auc": 0.5,
+            "true_negatives": 776,
+            "false_positives": 0,
+            "false_negatives": 280,
+            "true_positives": 0
+        },
+        "Logistic Regression": {
+            "threshold": 0.5,
+            "accuracy": 0.740530303030303,
+            "balanced_accuracy": 0.764101620029455,
+            "precision": 0.5066666666666667,
+            "recall": 0.8142857142857143,
+            "f1_score": 0.6246575342465753,
+            "macro_f1": 0.7131970739250243,
+            "average_precision": 0.6333852839346873,
+            "roc_auc": 0.8449443114874815,
+            "true_negatives": 554,
+            "false_positives": 222,
+            "false_negatives": 52,
+            "true_positives": 228
+        },
+        "Random Forest": {
+            "threshold": 0.5,
+            "accuracy": 0.7632575757575758,
+            "balanced_accuracy": 0.7681516936671575,
+            "precision": 0.5369458128078818,
+            "recall": 0.7785714285714286,
+            "f1_score": 0.6355685131195336,
+            "macro_f1": 0.7301264725485466,
+            "average_precision": 0.6235345426570531,
+            "roc_auc": 0.8413038475699558,
+            "true_negatives": 588,
+            "false_positives": 188,
+            "false_negatives": 62,
+            "true_positives": 218
+        }
+    },
+    "test_results_default_threshold": {
+        "Dummy Classifier": {
+            "threshold": 0.5,
+            "accuracy": 0.7341532639545885,
+            "balanced_accuracy": 0.5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0,
+            "macro_f1": 0.42334969994544464,
+            "average_precision": 0.26584673604541154,
+            "roc_auc": 0.5,
+            "true_negatives": 776,
+            "false_positives": 0,
+            "false_negatives": 281,
+            "true_positives": 0
+        },
+        "Logistic Regression": {
+            "threshold": 0.5,
+            "accuracy": 0.7483443708609272,
+            "balanced_accuracy": 0.7593714458671168,
+            "precision": 0.5176470588235295,
+            "recall": 0.7829181494661922,
+            "f1_score": 0.623229461756374,
+            "macro_f1": 0.7171545036054596,
+            "average_precision": 0.6591132819761986,
+            "roc_auc": 0.8447554756576292,
+            "true_negatives": 571,
+            "false_positives": 205,
+            "false_negatives": 61,
+            "true_positives": 220
+        },
+        "Random Forest": {
+            "threshold": 0.5,
+            "accuracy": 0.771050141911069,
+            "balanced_accuracy": 0.760079979454819,
+            "precision": 0.552,
+            "recall": 0.7366548042704626,
+            "f1_score": 0.6310975609756098,
+            "macro_f1": 0.7325583826825923,
+            "average_precision": 0.6659908018677699,
+            "roc_auc": 0.8384176541805775,
+            "true_negatives": 608,
+            "false_positives": 168,
+            "false_negatives": 74,
+            "true_positives": 207
+        }
+    },
+    "selected_model": "Logistic Regression",
+    "threshold_selection": {
+        "threshold": 0.4878800961136631,
+        "validation_precision": 0.5,
+        "validation_recall": 0.825,
+        "validation_f1": 0.6226415094339622,
+        "minimum_precision_target": 0.5,
+        "precision_target_met": true,
+        "strategy": "maximum_recall_at_minimum_precision"
+    },
+    "selected_model_validation_optimized": {
+        "threshold": 0.4878800961136631,
+        "accuracy": 0.7348484848484849,
+        "balanced_accuracy": 0.7636597938144329,
+        "precision": 0.5,
+        "recall": 0.825,
+        "f1_score": 0.6226415094339622,
+        "macro_f1": 0.7091309736950833,
+        "average_precision": 0.6333852839346873,
+        "roc_auc": 0.8449443114874815,
+        "true_negatives": 545,
+        "false_positives": 231,
+        "false_negatives": 49,
+        "true_positives": 231
+    },
+    "selected_model_test_optimized": {
+        "threshold": 0.4878800961136631,
+        "accuracy": 0.7379375591296121,
+        "balanced_accuracy": 0.753418846534835,
+        "precision": 0.5045662100456622,
+        "recall": 0.7864768683274022,
+        "f1_score": 0.6147426981919333,
+        "macro_f1": 0.7080881949741029,
+        "average_precision": 0.6591132819761986,
+        "roc_auc": 0.8447554756576292,
+        "true_negatives": 559,
+        "false_positives": 217,
+        "false_negatives": 60,
+        "true_positives": 221
+    }
+}

@@ -1,0 +1,22 @@
+,count,unique,top,freq,mean,std,min,25%,50%,75%,max
+customerID,4930,4930,6918-UMQCG,1,,,,,,,
+gender,4930,2,Male,2478,,,,,,,
+SeniorCitizen,4930.0,,,,0.16105476673427993,0.3676187445295396,0.0,0.0,0.0,0.0,1.0
+Partner,4930,2,No,2558,,,,,,,
+Dependents,4930,2,No,3463,,,,,,,
+tenure,4930.0,,,,32.47119675456389,24.64634996163026,0.0,9.0,29.0,56.0,72.0
+PhoneService,4930,2,Yes,4434,,,,,,,
+MultipleLines,4930,3,No,2347,,,,,,,
+InternetService,4930,3,Fiber optic,2177,,,,,,,
+OnlineSecurity,4930,3,No,2439,,,,,,,
+OnlineBackup,4930,3,No,2142,,,,,,,
+DeviceProtection,4930,3,No,2140,,,,,,,
+TechSupport,4930,3,No,2411,,,,,,,
+StreamingTV,4930,3,Yes,1941,,,,,,,
+StreamingMovies,4930,3,No,1931,,,,,,,
+Contract,4930,3,Month-to-month,2704,,,,,,,
+PaperlessBilling,4930,2,Yes,2920,,,,,,,
+PaymentMethod,4930,4,Electronic check,1654,,,,,,,
+MonthlyCharges,4930.0,,,,64.95008113590264,30.243673737992296,18.4,35.5,70.57499999999999,90.05,118.75
+TotalCharges,4923.0,,,,2305.0704854763358,2292.5509539473373,18.85,399.8,1389.2,3860.3,8684.8
+Churn,4930.0,,,,0.2653144016227181,0.4415452592914296,0.0,0.0,0.0,1.0,1.0

@@ -1,0 +1,38 @@
+{
+    "model_version": "20261203T153048Z",
+    "reference_records": 4930,
+    "incoming_records": 1057,
+    "simulated_drift_records": 1057,
+    "normal_significant_drift_features": [],
+    "simulated_significant_drift_features": [
+        "tenure",
+        "MonthlyCharges",
+        "InternetService"
+    ],
+    "prediction_drift": [
+        {
+            "scenario": "Normal Incoming",
+            "psi": 0.017655564705920244,
+            "ks_statistic": 0.02604946066117701,
+            "ks_pvalue": 0.5853362890569954,
+            "status": "STABLE",
+            "reference_mean_score": 0.414414215740583,
+            "incoming_mean_score": 0.4052928260769371,
+            "reference_predicted_churn_rate": 0.422920892494929,
+            "incoming_predicted_churn_rate": 0.41438032166508987,
+            "predicted_churn_rate_change_pp": -0.8540570829839111
+        },
+        {
+            "scenario": "Simulated Drift",
+            "psi": 0.23929448963311453,
+            "ks_statistic": 0.17450455861723543,
+            "ks_pvalue": 1.235378247573497e-23,
+            "status": "MODERATE",
+            "reference_mean_score": 0.414414215740583,
+            "incoming_mean_score": 0.5207479619168328,
+            "reference_predicted_churn_rate": 0.422920892494929,
+            "incoming_predicted_churn_rate": 0.5553453169347209,
+            "predicted_churn_rate_change_pp": 13.242442443979192
+        }
+    ]
+}
